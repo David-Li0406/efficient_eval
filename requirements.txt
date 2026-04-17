@@ -1,0 +1,6 @@
+# Runtime (LatentFactorProjectionEvaluator, run_synthetic_experiment.py)
+numpy>=1.24
+scikit-learn>=1.3
+
+# Tests (README: python -m pytest tests/ -v)
+pytest>=7.0

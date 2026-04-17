@@ -1,0 +1,56 @@
+{
+  "model_names": [
+    "google_gemma-2-27b-it",
+    "google_gemma-2-9b-it",
+    "meta-llama_Llama-3.1-8B-Instruct",
+    "Qwen_Qwen2.5-14B-Instruct",
+    "Qwen_Qwen2.5-7B-Instruct"
+  ],
+  "task_names": [
+    "arc_challenge",
+    "gsm8k",
+    "hellaswag",
+    "humaneval",
+    "mmlu_econometrics",
+    "mmlu_high_school_geography",
+    "mmlu_high_school_government_and_politics",
+    "mmlu_high_school_macroeconomics",
+    "mmlu_high_school_microeconomics",
+    "mmlu_high_school_psychology",
+    "mmlu_human_sexuality",
+    "mmlu_professional_psychology",
+    "mmlu_public_relations",
+    "mmlu_security_studies",
+    "mmlu_sociology",
+    "mmlu_us_foreign_policy"
+  ],
+  "metric_key": {
+    "arc_challenge": "acc,none",
+    "gsm8k": "exact_match,flexible-extract",
+    "hellaswag": "acc,none",
+    "humaneval": "pass@1,create_test",
+    "mmlu_econometrics": "acc,none",
+    "mmlu_high_school_geography": "acc,none",
+    "mmlu_high_school_government_and_politics": "acc,none",
+    "mmlu_high_school_macroeconomics": "acc,none",
+    "mmlu_high_school_microeconomics": "acc,none",
+    "mmlu_high_school_psychology": "acc,none",
+    "mmlu_human_sexuality": "acc,none",
+    "mmlu_professional_psychology": "acc,none",
+    "mmlu_public_relations": "acc,none",
+    "mmlu_security_studies": "acc,none",
+    "mmlu_sociology": "acc,none",
+    "mmlu_us_foreign_policy": "acc,none"
+  },
+  "source_paths": {
+    "google_gemma-2-27b-it": "/data/ai_screen/efficient_benchmark/efficient_eval/benchmarks/google_gemma-2-27b-it/google__gemma-2-27b-it/results_2026-04-01T16-47-01.529099.json",
+    "google_gemma-2-9b-it": "/data/ai_screen/efficient_benchmark/efficient_eval/benchmarks/google_gemma-2-9b-it/google__gemma-2-9b-it/results_2026-04-01T16-18-11.811369.json",
+    "meta-llama_Llama-3.1-8B-Instruct": "/data/ai_screen/efficient_benchmark/efficient_eval/benchmarks/meta-llama_Llama-3.1-8B-Instruct/meta-llama__Llama-3.1-8B-Instruct/results_2026-04-01T14-24-43.713788.json",
+    "Qwen_Qwen2.5-14B-Instruct": "/data/ai_screen/efficient_benchmark/efficient_eval/benchmarks/Qwen_Qwen2.5-14B-Instruct/Qwen__Qwen2.5-14B-Instruct/results_2026-04-01T15-23-05.424879.json",
+    "Qwen_Qwen2.5-7B-Instruct": "/data/ai_screen/efficient_benchmark/efficient_eval/benchmarks/Qwen_Qwen2.5-7B-Instruct/Qwen__Qwen2.5-7B-Instruct/results_2026-04-01T14-46-11.009585.json"
+  },
+  "scores_shape": [
+    5,
+    16
+  ]
+}
